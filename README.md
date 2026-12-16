@@ -40,6 +40,7 @@ The aim is faster delivery with the same quality bar, not code nobody has read.
 
 | Project | Stack | What it shows |
 |---|---|---|
+| [**finjan**](https://github.com/YusufAAslan/finjan) | Laravel 13, PHP 8.4, Bootstrap 5 | Production-style coffee-shop platform: bilingual storefront, online ordering, loyalty club, POS, sales analytics, 200+ tests |
 | [mini-crm](https://github.com/YusufAAslan/mini-crm) | Laravel, PostgreSQL | REST API for employees and tasks |
 | [fullstack-Blog-project](https://github.com/YusufAAslan/fullstack-Blog-project) | Laravel, React, MySQL | Full-stack app: API back end + React front end |
 | [Clinic_And_Store](https://github.com/YusufAAslan/Clinic_And_Store) | PHP MVC, JavaScript | Multilingual (EN/AR) site with admin panel and e-payment |
